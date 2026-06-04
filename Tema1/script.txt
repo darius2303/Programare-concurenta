@@ -1,0 +1,157 @@
+Script started on 2026-03-12 23:23:55+02:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="120" LINES="36"]
+[?2004h]0;darius@DESKTOP-FF2Q2B8: /mnt/c/users/trombalau/pcd/tema1[01;32mdarius@DESKTOP-FF2Q2B8[00m:[01;34m/mnt/c/users/trombalau/pcd/tema1[00m$ [7m./build.sh[27m./build.sh
+[?2004l+ conan install . --output-folder=build --build=missing
+[1m[35m
+======== Input profiles ========[0m
+[1m[36mProfile host:[0m
+[settings]
+arch=x86_64
+build_type=Release
+compiler=gcc
+compiler.cppstd=gnu17
+compiler.libcxx=libstdc++11
+compiler.version=13
+os=Linux
+[0m
+[1m[36mProfile build:[0m
+[settings]
+arch=x86_64
+build_type=Release
+compiler=gcc
+compiler.cppstd=gnu17
+compiler.libcxx=libstdc++11
+compiler.version=13
+os=Linux
+[0m
+[1m[35m
+======== Computing dependency graph ========[0m
+[1m[33mGraph root[0m
+[1m[36m    conanfile.py (tema1/1.0): /mnt/c/users/trombalau/pcd/tema1/conanfile.py[0m
+[1m[33mRequirements[0m
+[1m[36m    argtable3/3.3.1#5931eafe4686e62adaccc41d65b71c54 - Cache[0m
+[1m[36m    libconfig/1.7.3#b5e9de8e3fb271f87922c2e488651b54 - Cache[0m
+[1m[35m
+======== Computing necessary packages ========[0m
+[1m[33mRequirements[0m
+[1m[36m    argtable3/3.3.1#5931eafe4686e62adaccc41d65b71c54:c81087b06d1a5beef0ad711fc32d45f7a425a8f3#41c40ad7c91374fc91248c22c3805af8 - Cache[0m
+[1m[36m    libconfig/1.7.3#b5e9de8e3fb271f87922c2e488651b54:838c313f1b7acdfd23b222f0156e7c264dcc2515#c47d9217958cac80ceb04790b6c75db5 - Cache[0m
+[1m[35m
+======== Installing packages ========[0m
+[1m[32margtable3/3.3.1: Already installed! (1 of 2)[0m
+[1m[32mlibconfig/1.7.3: Already installed! (2 of 2)[0m
+[33mWARN: deprecated: Usage of deprecated Conan 1.X features that will be removed in Conan 2.X:[0m
+[33mWARN: deprecated:     'cpp_info.names' used in: libconfig/1.7.3[0m
+[1m[35m
+======== Finalizing install (deploy, generators) ========[0m
+[1m[35mconanfile.py (tema1/1.0): Writing generators to /mnt/c/users/trombalau/pcd/tema1/build[0m
+conanfile.py (tema1/1.0): Generator 'CMakeDeps' calling 'generate()'[0m
+[36mconanfile.py (tema1/1.0): CMakeDeps necessary find_package() and targets for your CMakeLists.txt
+    find_package(Argtable3)
+    find_package(libconfig)
+    target_link_libraries(... argtable3::argtable3 libconfig::libconfig)[0m
+conanfile.py (tema1/1.0): Generator 'CMakeToolchain' calling 'generate()'[0m
+conanfile.py (tema1/1.0): CMakeToolchain generated: conan_toolchain.cmake[0m
+[36mconanfile.py (tema1/1.0): CMakeToolchain: Preset 'conan-release' added to CMakePresets.json.
+    (cmake>=3.23) cmake --preset conan-release
+    (cmake<3.23) cmake <path> -G "Unix Makefiles" -DCMAKE_TOOLCHAIN_FILE=<output_folder>/conan_toolchain.cmake  -DCMAKE_POLICY_DEFAULT_CMP0091=NEW -DCMAKE_BUILD_TYPE=Release[0m
+conanfile.py (tema1/1.0): CMakeToolchain generated: /mnt/c/users/trombalau/pcd/tema1/build/CMakePresets.json[0m
+conanfile.py (tema1/1.0): CMakeToolchain generated: /mnt/c/users/trombalau/pcd/tema1/CMakeUserPresets.json[0m
+[1m[35mconanfile.py (tema1/1.0): Generating aggregated env files[0m
+conanfile.py (tema1/1.0): Generated aggregated env files: ['conanbuild.sh', 'conanrun.sh'][0m
+[1m[32mInstall finished successfully[0m
+[0m+ cmake -S . -B build -DCMAKE_TOOLCHAIN_FILE=build/conan_toolchain.cmake -DCMAKE_BUILD_TYPE=Release
+-- Using Conan toolchain: /mnt/c/users/trombalau/pcd/tema1/build/conan_toolchain.cmake
+-- Conan toolchain: Defining architecture flag: -m64
+-- Conan toolchain: C++ Standard 17 with extensions ON
+-- Conan: Target declared 'argtable3::argtable3'
+-- Conan: Component target declared 'libconfig::libconfig'
+-- Conan: Component target declared 'libconfig::libconfig++'
+-- Configuring done (0.2s)
+-- Generating done (0.3s)
+-- Build files have been written to: /mnt/c/users/trombalau/pcd/tema1/build
++ cmake --build build
+gmake[2]: Warning: File 'CMakeFiles/app1.dir/compiler_depend.make' has modification time 0.024 s in the future
+[ 16%] [32mBuilding C object CMakeFiles/app1.dir/app1.c.o[0m
+[ 33%] [32m[1mLinking C executable app1[0m
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 33%] Built target app1
+gmake[2]: Warning: File 'CMakeFiles/app2.dir/compiler_depend.make' has modification time 0.0062 s in the future
+[ 50%] [32mBuilding C object CMakeFiles/app2.dir/app2.c.o[0m
+[ 66%] [32m[1mLinking C executable app2[0m
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 66%] Built target app2
+gmake[2]: Warning: File 'CMakeFiles/app3.dir/compiler_depend.make' has modification time 0.0024 s in the future
+[ 83%] [32mBuilding C object CMakeFiles/app3.dir/app3.c.o[0m
+[01m[K/mnt/c/users/trombalau/pcd/tema1/app3.c:[m[K In function â€˜[01m[Kmain[m[Kâ€™:
+[01m[K/mnt/c/users/trombalau/pcd/tema1/app3.c:281:20:[m[K [01;35m[Kwarning: [m[Kpassing argument 1 of â€˜[01m[Kprintf[m[Kâ€™ from incompatible pointer type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wincompatible-pointer-types-Wincompatible-pointer-types]8;;[m[K]
+  281 |             printf([01;35m[Kstdout[m[K, "ADD %s=%s\n", key, value);
+      |                    [01;35m[K^~~~~~[m[K
+      |                    [01;35m[K|[m[K
+      |                    [01;35m[KFILE *[m[K
+In file included from [01m[K/usr/include/stdio.h:980[m[K,
+                 from [01m[K/home/darius/.conan2/p/b/argtac7863b37aa9b0/p/include/argtable3.h:36[m[K,
+                 from [01m[K/mnt/c/users/trombalau/pcd/tema1/app3.c:14[m[K:
+[01m[K/usr/include/x86_64-linux-gnu/bits/stdio2.h:84:32:[m[K [01;36m[Knote: [m[Kexpected â€˜[01m[Kconst char * restrict[m[Kâ€™ but argument is of type â€˜[01m[KFILE *[m[Kâ€™
+   84 | printf ([01;36m[Kconst char *__restrict __fmt[m[K, ...)
+      |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[01m[K/mnt/c/users/trombalau/pcd/tema1/app3.c:306:20:[m[K [01;35m[Kwarning: [m[Kpassing argument 1 of â€˜[01m[Kprintf[m[Kâ€™ from incompatible pointer type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wincompatible-pointer-types-Wincompatible-pointer-types]8;;[m[K]
+  306 |             printf([01;35m[Kstdout[m[K, "PUT %s=%s\n", key, value);
+      |                    [01;35m[K^~~~~~[m[K
+      |                    [01;35m[K|[m[K
+      |                    [01;35m[KFILE *[m[K
+[01m[K/usr/include/x86_64-linux-gnu/bits/stdio2.h:84:32:[m[K [01;36m[Knote: [m[Kexpected â€˜[01m[Kconst char * restrict[m[Kâ€™ but argument is of type â€˜[01m[KFILE *[m[Kâ€™
+   84 | printf ([01;36m[Kconst char *__restrict __fmt[m[K, ...)
+      |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[01m[K/mnt/c/users/trombalau/pcd/tema1/app3.c:332:20:[m[K [01;35m[Kwarning: [m[Kpassing argument 1 of â€˜[01m[Kprintf[m[Kâ€™ from incompatible pointer type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wincompatible-pointer-types-Wincompatible-pointer-types]8;;[m[K]
+  332 |             printf([01;35m[Kstdout[m[K, "DELETE %s\n", key);
+      |                    [01;35m[K^~~~~~[m[K
+      |                    [01;35m[K|[m[K
+      |                    [01;35m[KFILE *[m[K
+[01m[K/usr/include/x86_64-linux-gnu/bits/stdio2.h:84:32:[m[K [01;36m[Knote: [m[Kexpected â€˜[01m[Kconst char * restrict[m[Kâ€™ but argument is of type â€˜[01m[KFILE *[m[Kâ€™
+   84 | printf ([01;36m[Kconst char *__restrict __fmt[m[K, ...)
+      |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[01m[K/mnt/c/users/trombalau/pcd/tema1/app3.c:348:20:[m[K [01;35m[Kwarning: [m[Kpassing argument 1 of â€˜[01m[Kprintf[m[Kâ€™ from incompatible pointer type [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wincompatible-pointer-types-Wincompatible-pointer-types]8;;[m[K]
+  348 |             printf([01;35m[Kstdout[m[K, "PRINT %s=%s\n", key, env_value);
+      |                    [01;35m[K^~~~~~[m[K
+      |                    [01;35m[K|[m[K
+      |                    [01;35m[KFILE *[m[K
+[01m[K/usr/include/x86_64-linux-gnu/bits/stdio2.h:84:32:[m[K [01;36m[Knote: [m[Kexpected â€˜[01m[Kconst char * restrict[m[Kâ€™ but argument is of type â€˜[01m[KFILE *[m[Kâ€™
+   84 | printf ([01;36m[Kconst char *__restrict __fmt[m[K, ...)
+      |         [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[100%] [32m[1mLinking C executable app3[0m
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[100%] Built target app3
+[?2004h]0;darius@DESKTOP-FF2Q2B8: /mnt/c/users/trombalau/pcd/tema1[01;32mdarius@DESKTOP-FF2Q2B8[00m:[01;34m/mnt/c/users/trombalau/pcd/tema1[00m$ [7m./build/app3 -c vars.cfg[27m./build/app3 -c vars.cfg
+[?2004l„ ­û„*­û„*­û„*­ûEroare: variabila 'TEMP_VAR' nu exista
+[?2004h]0;darius@DESKTOP-FF2Q2B8: /mnt/c/users/trombalau/pcd/tema1[01;32mdarius@DESKTOP-FF2Q2B8[00m:[01;34m/mnt/c/users/trombalau/pcd/tema1[00m$ ./build/app3 -c vars.cfg.sh[K/app3 -c vars.cfg - [Ka 4
+[?2004lEroare: prea multe operatii in configurare
+[?2004h]0;darius@DESKTOP-FF2Q2B8: /mnt/c/users/trombalau/pcd/tema1[01;32mdarius@DESKTOP-FF2Q2B8[00m:[01;34m/mnt/c/users/trombalau/pcd/tema1[00m$ ./build/app3 -c vars.cfg -a 4[K[K[Km 1
+[?2004l„ ­ûEroare: numarul maxim de variabile de mediu depasit
+[?2004h]0;darius@DESKTOP-FF2Q2B8: /mnt/c/users/trombalau/pcd/tema1[01;32mdarius@DESKTOP-FF2Q2B8[00m:[01;34m/mnt/c/users/trombalau/pcd/tema1[00m$ ./build/app3 -c vars.cfg -m 1[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K--help
+[?2004l./build/app3: missing option -c|--config=<file>
+Utilizare: ./build/app3  [-h] -c <file> [-p <name>] [-m <n>] [-a <n>]
+  -c, --config=<file>       config file
+  -p, --profile=<name>      profile name
+  -m, --max-environ-values=<n> max env vars
+  -a, --allowed-operations=<n> max operations
+  -h, --help                show help
+[?2004h]0;darius@DESKTOP-FF2Q2B8: /mnt/c/users/trombalau/pcd/tema1[01;32mdarius@DESKTOP-FF2Q2B8[00m:[01;34m/mnt/c/users/trombalau/pcd/tema1[00m$ ./build/app3 --help[K[K[K[K[K[K-c 
+[?2004l./build/app3: option "-c" requires an argument
+Utilizare: ./build/app3  [-h] -c <file> [-p <name>] [-m <n>] [-a <n>]
+  -c, --config=<file>       config file
+  -p, --profile=<name>      profile name
+  -m, --max-environ-values=<n> max env vars
+  -a, --allowed-operations=<n> max operations
+  -h, --help                show help
+[?2004h]0;darius@DESKTOP-FF2Q2B8: /mnt/c/users/trombalau/pcd/tema1[01;32mdarius@DESKTOP-FF2Q2B8[00m:[01;34m/mnt/c/users/trombalau/pcd/tema1[00m$ e[K./build/app3 -c vars.cfg -a - [Km
+[?2004l./build/app3: invalid argument "-m" to option -a|--allowed-operations=<n>
+Utilizare: ./build/app3  [-h] -c <file> [-p <name>] [-m <n>] [-a <n>]
+  -c, --config=<file>       config file
+  -p, --profile=<name>      profile name
+  -m, --max-environ-values=<n> max env vars
+  -a, --allowed-operations=<n> max operations
+  -h, --help                show help
+[?2004h]0;darius@DESKTOP-FF2Q2B8: /mnt/c/users/trombalau/pcd/tema1[01;32mdarius@DESKTOP-FF2Q2B8[00m:[01;34m/mnt/c/users/trombalau/pcd/tema1[00m$ exit
+[?2004lexit
+
+Script done on 2026-03-12 23:26:57+02:00 [COMMAND_EXIT_CODE="1"]

@@ -1,0 +1,52 @@
+Script started on 2026-03-15 19:56:19+02:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="120" LINES="28"]
+[?2004h]0;darius@DESKTOP-FF2Q2B8: /mnt/c/users/trombalau/pcd/tema2[01;32mdarius@DESKTOP-FF2Q2B8[00m:[01;34m/mnt/c/users/trombalau/pcd/tema2[00m$ exit./app1 -p ads[1P-2[1Ps 3p 3 -s 4[Kclang-tidy app1.c -- -std=c17[11Pgcc app1.c -o app1clang-tidy app3.c -p build[9Pscript script.txtclear[Kgcc app3.c -o app3clear[Kgcc app3.c -o app3[K2[1P[C[1P[1@p[1@2
+[?2004l[?2004h]0;darius@DESKTOP-FF2Q2B8: /mnt/c/users/trombalau/pcd/tema2[01;32mdarius@DESKTOP-FF2Q2B8[00m:[01;34m/mnt/c/users/trombalau/pcd/tema2[00m$ gcc app2.c -o app2exit[K./app1 -p ads[1P-2[1Ps 3p 3 -s 4[Kclang-tidy app1.c -- -std=c17[11Pgcc app1.c -o app1clang-tidy app1.c -- -std=c17[1P[1@2
+[?2004l2 warnings generated.
+Suppressed 2 warnings (2 in non-user code).
+Use -header-filter=.* to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+[?2004h]0;darius@DESKTOP-FF2Q2B8: /mnt/c/users/trombalau/pcd/tema2[01;32mdarius@DESKTOP-FF2Q2B8[00m:[01;34m/mnt/c/users/trombalau/pcd/tema2[00m$ ./app2
+[?2004lNAME            PID    PPID   UID    EUID   GID    EGID   GROUP     
+systemd         1      0      0      0      0      0      root      
+init-systemd(Ub 2      1      0      0      0      0      root      
+init            6      2      0      0      0      0      root      
+systemd-journal 42     1      0      0      0      0      root      
+systemd-udevd   89     1      0      0      0      0      root      
+systemd-resolve 113    1      991    991    991    991    systemd-resolve
+systemd-timesyn 117    1      996    996    996    996    systemd-timesync
+cron            154    1      0      0      0      0      root      
+dbus-daemon     155    1      101    101    101    101    messagebus
+systemd-logind  168    1      0      0      0      0      root      
+rsyslogd        188    1      102    102    102    102    syslog    
+agetty          194    1      0      0      0      0      root      
+agetty          198    1      0      0      0      0      root      
+unattended-upgr 204    1      0      0      0      0      root      
+SessionLeader   294    2      0      0      0      0      root      
+Relay(301)      297    294    0      0      0      0      root      
+bash            301    297    1000   1000   1000   1000   darius    
+login           305    2      0      0      1000   1000   darius    
+systemd         352    1      1000   1000   1000   1000   darius    
+(sd-pam)        353    352    1000   1000   1000   1000   darius    
+bash            377    305    1000   1000   1000   1000   darius    
+SessionLeader   539    2      0      0      0      0      root      
+Relay(541)      540    539    0      0      0      0      root      
+sh              541    540    1000   1000   1000   1000   darius    
+sh              542    541    1000   1000   1000   1000   darius    
+sh              548    542    1000   1000   1000   1000   darius    
+node            552    548    1000   1000   1000   1000   darius    
+node            600    552    1000   1000   1000   1000   darius    
+node            622    552    1000   1000   1000   1000   darius    
+polkitd         5148   1      990    990    990    990    polkitd   
+node            17063  622    1000   1000   1000   1000   darius    
+SessionLeader   17520  2      0      0      0      0      root      
+Relay(17522)    17521  17520  0      0      0      0      root      
+node            17522  17521  1000   1000   1000   1000   darius    
+SessionLeader   17529  2      0      0      0      0      root      
+Relay(17531)    17530  17529  0      0      0      0      root      
+node            17531  17530  1000   1000   1000   1000   darius    
+script          25715  301    1000   1000   1000   1000   darius    
+bash            25716  25715  1000   1000   1000   1000   darius    
+app2            25784  25716  1000   1000   1000   1000   darius    
+[?2004h]0;darius@DESKTOP-FF2Q2B8: /mnt/c/users/trombalau/pcd/tema2[01;32mdarius@DESKTOP-FF2Q2B8[00m:[01;34m/mnt/c/users/trombalau/pcd/tema2[00m$ exit
+[?2004lexit
+
+Script done on 2026-03-15 19:56:51+02:00 [COMMAND_EXIT_CODE="0"]

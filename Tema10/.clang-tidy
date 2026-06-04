@@ -1,0 +1,13 @@
+---
+Checks: >
+  -*,
+  clang-analyzer-core.*,
+  clang-analyzer-unix.*,
+  concurrency-*,
+  misc-*,
+  -misc-include-cleaner,
+  performance-*,
+  portability-*,
+  -concurrency-mt-unsafe
+WarningsAsErrors: '*'
+HeaderFilterRegex: ''

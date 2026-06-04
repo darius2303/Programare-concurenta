@@ -1,0 +1,4 @@
+
+[SOCKET] mesaj din INET
+[SOCKET] mesaj din UNIX
+[FIFO] mesaj din FIFO

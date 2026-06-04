@@ -1,0 +1,1 @@
+Cerinte. Pentru aceasta tema, veti realiza o mini aplicatie interactiva, pe baza careia veti putea gestiona lucrul cu fisierele. Preluati, la fiecare pas, interactiv, de la STDIN, informatii legate de: fisierul din care doriti sa cititi datele, cati bytes doriti sa cititi din acesta, si destinatia fisierului in care doriti sa realizati scrierea.
